@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+/* Light mode for this dark-first UI without rewriting all utility classes. */
+.app-theme-light {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+.app-theme-light img,
+.app-theme-light video,
+.app-theme-light canvas,
+.app-theme-light iframe {
+  filter: invert(1) hue-rotate(180deg);
+}
